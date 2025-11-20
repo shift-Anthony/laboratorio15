@@ -22,6 +22,7 @@ boton.addEventListener('click', () => {
     //eliminando el h2 original
     setTimeout(() => {
         if (h2Original) {
+            h2Original.textContent = ' se eliminara en dos segundos' 
             seccion.removeChild(h2Original);
         }
     },2000);
